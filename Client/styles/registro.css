@@ -1,0 +1,39 @@
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.datos-box{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 30px;
+
+    background: #fafafa;
+}
+
+.dato-item{
+    display: flex;
+    flex-direction: column;
+}
+
+.dato-label{
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.dato-valor{
+    font-size: 1rem;
+}

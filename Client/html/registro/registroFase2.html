@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPLEJO ESMERALDA - Registro</title>
+    <link rel="stylesheet" href="../../styles/style.css">
+    <link rel="icon" href="../../assets/favicon.ico">
+</head>
+<body>
+    <div class="main-center">
+        <div class="form-container">
+            <a href="./registroFase1.html">atras</a>
+            <img
+                src="../../assets/eca.png"
+                alt="Formulario"
+                class="form-img"
+            />
+
+            <form id="formulario-usuario">
+                <div style="margin-bottom: 2rem">
+                    <h2 class="form-title">COMPLEJO ESMERALDA</h2>
+                    <p class="form-desc">
+                        Se registrarán el nombre, la foto y el correo electrónico asociados con tu Cuenta de Google cuando subas archivos y envíes este formulario.
+                    </p>
+                </div>
+
+                <div class="form-checkbox-row">
+                    <input
+                        type="checkbox"
+                        id="tiene_obra_social"
+                        class="form-checkbox"
+                    />
+                    <label
+                        for="tiene_obra_social"
+                        style="margin: 0; font-weight: 500"
+                        class="form-label"
+                    >
+                        ¿Cuenta con obra social?
+                    </label>
+                </div>
+
+                <div id="contenedor_obra_social" style="display: none;">
+                    <label for="obra_social" class="form-label">Indique la obra social*</label>
+                    <input
+                        type="text"
+                        name="obraSocial"
+                        id="obra_social"
+                        class="form-input"
+                        placeholder="Ingrese su obra social"
+                    />
+                </div>
+
+                <div class="form-checkbox-row">
+                    <input
+                        type="checkbox"
+                        id="autoriza_retirarse_solo"
+                        class="form-checkbox"
+                    />
+                    <label
+                        for="autoriza_retirarse_solo"
+                        style="margin: 0; font-weight: 500"
+                        class="form-label"
+                    >
+                        En caso de ser menor de 18 años, autorizo al alumno a retirarse solo del establecimiento
+                    </label>
+                </div>
+
+                <div class="form-checkbox-row">
+                    <input
+                        type="checkbox"
+                        id="tiene_patologia"
+                        class="form-checkbox"
+                    />
+                    <label
+                        for="tiene_patologia"
+                        style="margin: 0; font-weight: 500"
+                        class="form-label"
+                    >
+                        ¿Cuenta con alguna patología?
+                    </label>
+                </div>
+
+                <div id="contenedor_patologias" style="display: none;">
+                    <label for="tipo_patologia" class="form-label">Patologías*</label>
+                    <select name="tipoPatologia" id="tipo_patologia" class="form-select">
+                        <option value="">Seleccione una opción</option>
+                        <option value="ProblemasCardiacos">Problemas cardíacos</option>
+                        <option value="Diabetes">Diabetes</option>
+                        <option value="Hipertension">Hipertensión</option>
+                        <option value="Convulsiones">Convulsiones</option>
+                        <option value="Otros">Otros</option>
+                    </select>
+                </div>
+
+                <div id="contenedor_detalle_patologia" style="display: none;">
+                    <label for="detalle_patologia" class="form-label">Detalle la patología*</label>
+                    <input
+                        type="text"
+                        name="detallePatologia"
+                        id="detalle_patologia"
+                        class="form-input"
+                        placeholder="Detalle la patología"
+                    />
+                </div>
+
+                <div class="form-checkbox-row">
+                    <input
+                        type="checkbox"
+                        id="tuvo_intervenciones"
+                        class="form-checkbox"
+                    />
+                    <label
+                        for="tuvo_intervenciones"
+                        style="margin: 0; font-weight: 500"
+                        class="form-label"
+                    >
+                        Tuvo intervenciones quirúrgicas recientes (últimos 2 años)
+                    </label>
+                </div>
+
+                <div id="contenedor_intervencion_quirurgica" style="display: none;">
+                    <label for="detalle_intervencion_quirurgica" class="form-label">Detalle la intervención quirúrgica*</label>
+                    <input
+                        type="text"
+                        name="detalleIntervencionQuirurgica"
+                        id="detalle_intervencion_quirurgica"
+                        class="form-input"
+                        placeholder="Detalle la intervención quirúrgica"
+                    />
+                </div>
+
+                <div class="form-checkbox-row">
+                    <input
+                        type="checkbox"
+                        id="es_alergico"
+                        class="form-checkbox"
+                    />
+                    <label
+                        for="es_alergico"
+                        style="margin: 0; font-weight: 500"
+                        class="form-label"
+                    >
+                        ¿Usted es alérgico?
+                    </label>
+                </div>
+
+                <div id="contenedor_alergia" style="display: none;">
+                    <label for="detalle_alergia" class="form-label">Detalle a qué medicamento o sustancia es alérgico*</label>
+                    <input
+                        type="text"
+                        name="detalleAlergia"
+                        id="detalle_alergia"
+                        class="form-input"
+                        placeholder="Detalle la alergia"
+                    />
+                </div>
+
+                <button type="submit" id="btnRegister2" class="form-btn">Siguiente</button>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="../../scripts/registroStorage.js"></script>
+</body>
+</html>
+

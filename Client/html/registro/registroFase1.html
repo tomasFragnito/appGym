@@ -1,0 +1,170 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPLEJO ESMERALDA - Registro</title>
+    <link rel="stylesheet" href="../../styles/style.css">
+    <link rel="stylesheet" href="../../styles/registro.css">
+    <link rel="stylesheet" href="../../styles/error.css">
+    <link rel="icon" href="../../assets/favicon.ico">
+</head>
+<body>
+    <div class="main-center">
+        <div class="form-container">
+            <a href="../../index.html">atras</a>
+            <img
+                src="../../assets/eca.png"
+                alt="Formulario"
+                class="form-img"
+            />
+
+            <form id="formulario-usuario">
+                <div style="margin-bottom: 2rem">
+                    <h2 class="form-title">COMPLEJO ESMERALDA</h2>
+                    <p class="form-desc">
+                        Se registrarán el nombre, la foto y el correo electrónico asociados con tu Cuenta de Google cuando subas archivos y envíes este formulario.
+                    </p>
+                </div>
+
+                <label for="nombre" class="form-label">Nombre*</label>
+                <input
+                    type="text"
+                    name="nombre"
+                    id="nombre"
+                    class="form-input"
+                    placeholder="Ingrese su nombre"
+                    required
+                />
+
+                <label for="apellido" class="form-label">Apellido*</label>
+                <input
+                    type="text"
+                    name="apellido"
+                    id="apellido"
+                    class="form-input"
+                    placeholder="Ingrese su apellido"
+                    required
+                />
+
+                <label for="correo_electronico" class="form-label">Correo electrónico*</label>
+                <input
+                    type="email"
+                    name="correoElectronico"
+                    id="correo_electronico"
+                    class="form-input"
+                    placeholder="Ingrese su correo"
+                    required
+                />
+                <p id="error-correo_electronico" class="form-error" hidden></p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password" class="form-label">Contraseña*</label>
+                        <input
+                            type="password"
+                            name="password"
+                            id="password"
+                            class="form-input"
+                            placeholder="Ingrese su contraseña"
+                            required
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password2" class="form-label">Ingrese nuevamente la contraseña*</label>
+                        <input 
+                            type="password" 
+                            name="password2" 
+                            id="password2" 
+                            class="form-input" 
+                            placeholder="Ingrese su contraseña nuevamente" 
+                            required 
+                        />
+                    </div>
+                </div>
+                <p id="error-password" class="form-error" hidden></p>
+
+                <label for="numero_documento" class="form-label">Número de documento*</label>
+                <input
+                    type="number"
+                    name="numeroDocumento"
+                    id="numero_documento"
+                    class="form-input"
+                    placeholder="Ingrese su DNI"
+                    required
+                />
+
+                <label for="fecha_nacimiento" class="form-label">Fecha de nacimiento*</label>
+                <input 
+                    type="date" 
+                    id="fecha_nacimiento" 
+                    name="fechaNacimiento"
+                    class="form-input"
+                    value="2024-05-15"
+                    min="1910-01-01" 
+                    max="2025-12-31"
+                    required
+                />
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="celular" class="form-label">Celular</label>
+                        <input
+                            type="tel"
+                            name="celular"
+                            id="celular"
+                            class="form-input"
+                            placeholder="Ingrese su celular"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono_linea" class="form-label">Teléfono de línea</label>
+                        <input
+                            type="text"
+                            name="telefonoLinea"
+                            id="telefono_linea"
+                            class="form-input"
+                            placeholder="Ingrese su teléfono de línea"
+                        />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="direccion" class="form-label">Dirección (calle y altura)</label>
+                        <input
+                            type="text"
+                            name="direccion"
+                            id="direccion"
+                            class="form-input"
+                            placeholder="Ingrese su dirección"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="localidad" class="form-label">Localidad</label>
+                        <input
+                            type="text"
+                            name="localidad"
+                            id="localidad"
+                            class="form-input"
+                            placeholder="Ingrese su localidad"
+                        />
+                    </div>
+                </div>
+
+                <button type="submit" id="btnRegister1" class="form-btn">Siguiente</button>
+            </form>
+            
+            <button type="submit" id="btnRegisterTest" class="form-btn">Registrarse test</button>
+        </div>
+    </div>
+
+    <script type="module" src="../../scripts/registroStorage.js"></script>
+    <script type="module" src="../../scripts/registerTest.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPLEJO ESMERALDA - Ingreso</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/index.css">
+    <link rel="icon" href="../assets/favicon.ico">
+</head>
+<body>
+    <div class="main-center">
+        <div class="form-container">
+            <a href="../index.html">atras</a>
+            <img
+                src="../assets/eca.png"
+                alt="Formulario"
+                class="form-img"
+            />
+            <div style="margin-bottom: 2rem">
+                <h2 class="form-title">COMPLEJO ESMERALDA</h2>
+            </div>
+            <form id="formulario-usuario">
+
+                <label for="correo_electronico" class="form-label">Correo electrónico</label>
+                <input
+                    type="email"
+                    name="correoElectronico"
+                    id="correo_electronico"
+                    class="form-input"
+                    placeholder="Ingrese su correo"
+                    required
+                />
+
+                <label for="password" class="form-label">Contraseña</label>
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    class="form-input"
+                    placeholder="Ingrese su contraseña"
+                    required
+                />
+
+                <button type="submit" class="form-btn">Ingresar</button>
+            </form>
+
+            <div class="menu">
+                <a href="./registro.html" class="form-btn register">Registrarse</a>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="../scripts/ingreso.js"></script>
+</body>
+</html>
