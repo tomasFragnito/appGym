@@ -27,5 +27,5 @@ export const loginUser = async (user: User) => {
         throw new Error("el usuario no existe");
     }
     
-    return "";  
+    return existente;  
 }

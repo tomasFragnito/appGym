@@ -26,18 +26,20 @@ export async function registrarUsuario(usuario) {
 
 }
 
-export async function iniciarSesion(credenciales) {
-    const respuesta = await fetch("http://localhost:3000/api/user/login", {
+export async function iniciarSesion(data) {
+    const res = await fetch("http://localhost:3000/api/user/login", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
         },
-        body: JSON.stringify(credenciales)
+        body: JSON.stringify(data)
     });
 
-    if (!respuesta.ok) {
+    if (!res.ok) {
         throw new Error("Correo o contraseña incorrectos.");
     }
 
-    return await respuesta.json();
+    const json = await res.json();
+
+    return json.json;
 }

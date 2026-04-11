@@ -1,5 +1,6 @@
 import { Request, Response  } from "express";
 import { registerUser, loginUser } from "../services/user.service";
+import { createToken } from "../services/auth.service"
 
 export const register = async (req: Request, res: Response) => {
     try{
@@ -18,14 +19,15 @@ export const register = async (req: Request, res: Response) => {
 }
 
 export const login = async (req: Request, res: Response) => {
-    console.log(req.body);
     try{
+        
         const user = await loginUser(req.body);
+        const token = createToken(user.id);
 
         console.log("login OK");
 
         return res.status(200).json({
-            json: "Registro OK"
+            json: token
         });
     }
     catch(error){

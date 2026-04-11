@@ -1,4 +1,5 @@
 import { iniciarSesion } from "./callbacks.js";
+import { Usuario } from "../models/usuario.js"
 
 const formulario = document.getElementById("formulario-usuario");
 const correoInput = document.getElementById("correo_electronico");
@@ -29,12 +30,18 @@ export function limpiarFormularioIngreso() {
 
 if (formulario) {
 
-    formulario.addEventListener("submit", (e) => {
+    formulario.addEventListener("submit", async (e) => {
 
         e.preventDefault();
+        
+        try {
+            const token = await iniciarSesion(obtenerPayloadIngreso());
+            Usuario.saveToken(token);
 
-        iniciarSesion(obtenerPayloadIngreso());
-
+            console.log("token:", token);
+        } catch (error) {
+            console.error("ERROR:", error);
+        }
     });
 
 }

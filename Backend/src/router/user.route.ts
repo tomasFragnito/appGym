@@ -8,6 +8,7 @@ import { register, login } from "../controller/user.controller";
 const router = Router()
 
 const saludar = (req: Request, res: Response) => {
+    console.log("saludando test")
     try{
         res.json("hola!");
     }
@@ -17,7 +18,8 @@ const saludar = (req: Request, res: Response) => {
 }
 
 router.post("/user/register", hashPasswordCreate, userValidation, register);
-router.post("/user/login", hashPasswordCompare, loginValidation ,login);
+router.post("/user/login", hashPasswordCompare ,login);
+//router.get('/name', authJwt, getName);
 
 router.get("/hola", saludar);
 

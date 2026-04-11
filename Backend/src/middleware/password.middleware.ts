@@ -28,16 +28,20 @@ export const hashPasswordCreate = async (req: Request, res: Response, next: Next
 export const hashPasswordCompare = async ( req: Request, res: Response, next: NextFunction) => {
 
   const { password, correoElectronico } = req.body;
-  console.log(req.body);
 
   try {
-    const user  = await findUserByEmail(correoElectronico);
+    const user = await findUserByEmail(correoElectronico);
 
     if (!user || !user.password) {
       return res.status(401).json({ error: "Credenciales inválidas" });
     }
 
-    const ok = bcrypt.compare(password, user.password);
+    const ok = await bcrypt.compare(password, user.password);
+
+    if (!ok) {
+      return res.status(401).json({ error: "Credenciales inválidas" });
+    }
+
     next();
   } catch (err) {
     res.status(500).json({ error: "Error de contraseña" });

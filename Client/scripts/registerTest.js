@@ -7,7 +7,7 @@ const datosUsuario = {
     nombre: "Juanse",
     apellido: "Gomez",
     fechaNacimiento: "1993-07-21",
-    correoElectronico: "juan8392.gomez4721@testmail.com",
+    correoElectronico: "juanse@testmail.com",
     password: "123",
     numeroDocumento: "34892176",
     celular: "+5491127384956",

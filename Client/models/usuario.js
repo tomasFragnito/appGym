@@ -65,4 +65,16 @@ export class Usuario {
         this.esAlergico = esAlergico;
         this.detalleAlergia = detalleAlergia;
     }
+
+    static saveToken(token) {
+        localStorage.setItem("token", token);
+    }
+
+    static getToken() {
+        return localStorage.getItem("token");
+    }
+
+    static closeSession() {
+        localStorage.removeItem("token");
+    }
 }
