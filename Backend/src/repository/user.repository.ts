@@ -17,11 +17,13 @@ export const getUser = async (user:User) => {
 
 export const findUserByEmail = async (email:String) => {
     try{
-        return await Usuario.findOne({            
+        const user = await Usuario.findOne({            
             where: {
                 correoElectronico: email
             }
         });
+
+        return user;
     }
     catch(error){
         console.error("error al obtener usuario: "+error);

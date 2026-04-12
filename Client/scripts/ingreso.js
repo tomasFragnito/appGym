@@ -39,6 +39,7 @@ if (formulario) {
             Usuario.saveToken(token);
 
             console.log("token:", token);
+            window.location.href = "menu.html";
         } catch (error) {
             console.error("ERROR:", error);
         }
